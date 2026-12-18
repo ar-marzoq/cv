@@ -383,6 +383,7 @@ html[dir="ltr"] #wipe.on.off{transform-origin:right center}
 <style>
 #bgfx{position:fixed;inset:0;width:100vw;height:100vh;z-index:-1;pointer-events:none;display:block}
 html{background:none!important}
+header.mast{background-color:transparent!important}
 </style>
 <script>
 (function(){
@@ -419,8 +420,8 @@ html{background:none!important}
     x.lineWidth=.6;
     for(var i=0;i<pts.length;i++){var p=pts[i];
       for(var j=i+1;j<pts.length;j++){var q=pts[j],dx=p.x-q.x,dy=p.y-q.y,d=dx*dx+dy*dy;
-        if(d<L*L){x.strokeStyle=rgba(cur,.16*(1-Math.sqrt(d)/L));x.beginPath();x.moveTo(p.x,p.y);x.lineTo(q.x,q.y);x.stroke();}}
-      x.fillStyle=rgba(cur,.32);x.beginPath();x.arc(p.x,p.y,p.r,0,6.283);x.fill();}
+        if(d<L*L){x.strokeStyle=rgba(cur,.2*(1-Math.sqrt(d)/L));x.beginPath();x.moveTo(p.x,p.y);x.lineTo(q.x,q.y);x.stroke();}}
+      x.fillStyle=rgba(cur,.42);x.beginPath();x.arc(p.x,p.y,p.r,0,6.283);x.fill();}
   }
   var last=0,run=true;
   function loop(t){if(!run)return;requestAnimationFrame(loop);if(t-last<33)return;last=t;readBrandTick++;if(readBrandTick%15===0)readBrand();frame(t);}
