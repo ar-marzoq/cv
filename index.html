@@ -1,3 +1,12 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="عبدالرحمن حسين مرزوق — قائد تربوي، ملف الإنجاز والسيرة المهنية | Abdulrhman Hussain Marzooq — educational leader, portfolio & CV">
+<meta property="og:title" content="عبدالرحمن مرزوق · ملف الإنجاز">
+<meta property="og:description" content="قائد تربوي في مدرسة دولية بمنهج بريطاني، PMP، ومؤسس «باختصار تربوي».">
+<meta name="theme-color" content="#FAF7F2">
 <title>عبدالرحمن مرزوق</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600&family=Cormorant+Garamond:wght@500;600;700&display=swap">
@@ -7,7 +16,7 @@
    institution's brand colour and closes with a reflection («انعكاس») set as a journal note. */
 :root{
   --ink:#FAF7F2; --surface:#FFFFFF; --raise:#F3EEE6; --line:rgba(40,32,20,.13);
-  --ivory:#1F1B16; --muted:#6A6458;
+  --ivory:#1F1B16; --muted:#5C5447;
   --brand:#E07F0E; --tint:#B25F00; --band2:#5A3208;
   --f-display:"Amiri","Cormorant Garamond",Georgia,serif;
   --f-body:"IBM Plex Sans Arabic","Segoe UI",Tahoma,system-ui,sans-serif;
@@ -41,7 +50,7 @@ a{color:var(--tint)}
 html[lang="en"] .name{font-family:var(--f-latin)}
 .titles{display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:10px;font-size:14.5px;color:var(--muted)}
 .titles b{color:var(--ivory);font-weight:500}
-.titles>span+span::before{content:"·";margin-inline-end:14px;color:var(--brand)}
+.titles>span+span::before{content:"·";margin-inline-end:10px;color:var(--brand)}@media(max-width:760px){.titles{display:grid;gap:4px}.titles>span+span::before{content:none}}
 .pitch{font-family:var(--f-display);font-size:clamp(21px,2.6vw,27px);line-height:1.55;margin:18px 0 0;max-width:34ch;color:var(--ivory)}
 html[lang="en"] .pitch{font-family:var(--f-latin);font-weight:500;max-width:46ch}
 .pitch em{font-style:normal;color:var(--tint)}
@@ -55,9 +64,9 @@ html[lang="en"] .pitch{font-family:var(--f-latin);font-weight:500;max-width:46ch
 .btn small{color:var(--muted);font-size:12px}
 
 .tabs{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:color-mix(in srgb,var(--ink) 93%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
-.tabs .wrap{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none;-webkit-mask-image:linear-gradient(to left,transparent,#000 24px calc(100% - 24px),transparent);mask-image:linear-gradient(to left,transparent,#000 24px calc(100% - 24px),transparent)}
+.tabs .wrap{display:flex;gap:2px;overflow-x:auto;scroll-snap-type:x proximity;scrollbar-width:none;-webkit-mask-image:linear-gradient(to left,transparent,#000 24px calc(100% - 24px),transparent);mask-image:linear-gradient(to left,transparent,#000 24px calc(100% - 24px),transparent)}
 .tabs .wrap::-webkit-scrollbar{display:none}
-.tab{flex:0 0 auto;background:none;border:0;color:var(--muted);font:inherit;font-size:15px;padding:16px 13px 13px;cursor:pointer;border-bottom:3px solid transparent;display:flex;align-items:center;gap:8px}
+.tab{flex:0 0 auto;min-height:44px;scroll-snap-align:center;background:none;border:0;color:var(--muted);font:inherit;font-size:15px;padding:16px 13px 13px;cursor:pointer;border-bottom:3px solid transparent;display:flex;align-items:center;gap:8px}
 .tab i{width:9px;height:9px;border-radius:50%;background:var(--c)}
 .tab[aria-selected="true"]{color:var(--ivory);border-bottom-color:var(--c)}
 .tab:hover{color:var(--ivory)}
@@ -176,7 +185,7 @@ html[lang="en"] .vm .big{font-size:clamp(22px,2.8vw,31px);line-height:1.3}
 .chan h4{font-size:21px;font-family:var(--f-display)}
 .chan p{margin:0;color:var(--muted);font-size:15px}
 .chan .handle{font-family:var(--f-body);font-size:14px;color:var(--ivory)}
-.btn.li{background:#0A66C2;border-color:#0A66C2;color:#fff}
+.btn.li{background:var(--surface);border-color:var(--line);color:#0A66C2;font-weight:600}.btn.li::before{content:"in";display:inline-grid;place-items:center;width:18px;height:18px;border-radius:4px;background:#0A66C2;color:#fff;font:700 11px/1 system-ui,sans-serif;margin-inline-end:8px}
 .vault-intro{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:24px;align-items:start}
 .policy{display:grid;gap:8px;margin:0;padding:16px 18px;border:1px dashed color-mix(in srgb,var(--tint) 50%,transparent);border-radius:12px;font-size:14px;color:var(--muted);list-style:none}
 .policy li::before{content:"✕";color:#E07070;margin-inline-end:8px;font-size:12px}
@@ -258,7 +267,7 @@ html[dir="rtl"] .reel-run{animation-name:marqR}
 .panel:not([hidden]){animation:panelIn .7s ease both}
 @keyframes panelIn{from{opacity:0}to{opacity:1}}
 .rv{opacity:0;transform:translateY(22px);filter:blur(5px);transition:opacity .85s cubic-bezier(.2,.7,.2,1) var(--d,0ms),transform .85s cubic-bezier(.2,.7,.2,1) var(--d,0ms),filter .85s ease var(--d,0ms)}
-.rv.in{opacity:1;transform:none;filter:none}
+.rv.in{opacity:1;transform:none;filter:none}@media(max-width:760px){.rv{filter:none}}
 .cta{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;width:100%;padding:18px 22px;border-radius:14px;border:1px solid color-mix(in srgb,var(--tint) 35%,var(--line));background:linear-gradient(120deg,color-mix(in srgb,var(--brand) 10%,var(--surface)),var(--surface));font:inherit;color:var(--ivory);cursor:pointer;text-align:start;font-size:15.5px}
 .cta b{color:var(--tint);white-space:nowrap}
 #p-season .band{min-height:min(50vh,420px);align-content:end;background:radial-gradient(800px 320px at 85% 0%,rgba(229,184,92,.42),transparent 70%),linear-gradient(180deg,#2A1E10,#100B05)}
@@ -470,7 +479,7 @@ header.mast{background-color:transparent!important}
       </div>
       <div style="display:grid;gap:14px">
         <div class="proof">
-          <div><b data-n="3">3</b><span><span class="ar">سنوات متتالية من «التميز المدرسي» لمدرستنا من هيئة تقويم التعليم والتدريب</span><span class="en">consecutive years of ETEC “School Excellence” for our school</span></span></div>
+          <div><b data-n="3">3</b><span><span class="ar">سنوات متتالية من «التميز المدرسي» لمرحلتي الابتدائية والمتوسطة من هيئة تقويم التعليم والتدريب</span><span class="en">consecutive years of ETEC “School Excellence” for our primary & intermediate stages</span></span></div>
           <div><b data-n="14">14</b><span><span class="ar">عامًا في أنجال، منها 11 عامًا مديرًا عامًا يتولى ماليتها</span><span class="en">years at Anjaal, 11 of them as GM running its finances</span></span></div>
           <div data-go="series" role="link" tabindex="0" style="cursor:pointer" title="السلاسل الأسبوعية"><b data-n="3">3</b><span><span class="ar">سلاسل أسبوعية أنشرها: «باختصار تربوي»، «من الجامعة إلى المدرسة»، «PMP في المدرسة»</span><span class="en">weekly series I publish on research, university-to-school and PMP in school</span></span></div>
           <div><b data-n="2">2</b><span><span class="ar">رخصتان مهنيتان: القيادة المدرسية والإرشاد الطلابي، مع PMP</span><span class="en">professional licences, school leadership & counselling, plus PMP</span></span></div>
@@ -522,7 +531,7 @@ header.mast{background-color:transparent!important}
     <div class="sec-h" style="margin-top:22px"><h3><span class="ar">قيمي، وكيف تظهر في عملي</span><span class="en">My values, and how they show in my work</span></h3></div>
     <div class="values">
     <button class="value" data-go="expertise"><b><em>1</em><span class="ar">الإخلاص والأمانة</span><span class="en">Integrity & trust</span></b><p><span class="ar">أتولى مالية أنجال منذ سنوات بأنظمة شفافة وصلاحيات واضحة: كلٌّ يرى ما يحتاجه فقط.</span><span class="en">I have run Anjaal's finances for years on transparent systems with clear permissions: everyone sees only what they need.</span></p><i><span class="ar">الشاهد في: الخبرات النوعية ←</span><span class="en">See: Expertise →</span></i></button>
-    <button class="value" data-go="nahda"><b><em>2</em><span class="ar">القدوة</span><span class="en">Leading by example</span></b><p><span class="ar">لا أطلب من فريقي ما لا أفعله: أبني الأنظمة بيدي، واخترت الوكالة لأتعلّم ما أقود فيه.</span><span class="en">I never ask my team for what I don't do myself: I build the systems with my own hands, and stepped to Vice Principal to study what I lead.</span></p><i><span class="ar">الشاهد في: نهضة ←</span><span class="en">See: Nahda →</span></i></button>
+    <button class="value" data-go="nahda"><b><em>2</em><span class="ar">القدوة</span><span class="en">Leading by example</span></b><p><span class="ar">لا أطلب من فريقي ما لا أفعله: أبني الأنظمة بيدي، واخترت منصب الوكيل هذا العام لأُتمّ ماجستير القيادة التربوية.</span><span class="en">I never ask my team for what I don't do myself: I build the systems with my own hands, and took the Vice Principal role this year to complete my MA in Educational Leadership.</span></p><i><span class="ar">الشاهد في: نهضة ←</span><span class="en">See: Nahda →</span></i></button>
     <button class="value" data-go="bakhtisar"><b><em>3</em><span class="ar">الإتقان والتحقق</span><span class="en">Mastery & verification</span></b><p><span class="ar">لا أنشر حديثًا قبل التحقق من لفظه ودرجته، ولا أحكم على أداء قبل أن أرى بياناته.</span><span class="en">I never publish a hadith before checking its wording and grading, and never judge performance before seeing its data.</span></p><i><span class="ar">الشاهد في: باختصار ←</span><span class="en">See: Bi5tesar →</span></i></button>
     <button class="value" data-go="evidence"><b><em>4</em><span class="ar">الانتماء للوطن</span><span class="en">National belonging</span></b><p><span class="ar">في مدرسة دولية، تبقى الهوية السعودية حاضرة كل عام: اليوم الوطني، ويوم التأسيس، ورحلات تعرّف الطلاب بوطنهم.</span><span class="en">In an international school, Saudi identity is present every year: National Day, Founding Day, and trips that introduce students to their country.</span></p><i><span class="ar">الشاهد في: الشواهد ←</span><span class="en">See: Evidence →</span></i></button>
     <button class="value" data-go="nahda"><b><em>5</em><span class="ar">التمكين وصناعة القادة</span><span class="en">Empowerment & building leaders</span></b><p><span class="ar">أصنع القادة من الطلاب بمنهج مكتوب، وأمكّن المعلمين بتطوير مهني يحل مشكلاتهم الفعلية.</span><span class="en">I build student leaders through a written curriculum, and empower teachers with PD that solves their real problems.</span></p><i><span class="ar">الشاهد في: نهضة ←</span><span class="en">See: Nahda →</span></i></button>
@@ -553,7 +562,7 @@ header.mast{background-color:transparent!important}
         <li><span><span class="ar"><b>جودة واعتماد:</b> نالت مدرستنا «التميز المدرسي» ثلاث سنوات متتالية، وأبني منصة شواهد تربط معايير هيئة تقويم التعليم والتدريب بمعايير Cognia وCIS، بعد أن قدت الاستعداد لاعتماد Cognia.</span><span class="en"><b>Quality & accreditation:</b> our school earned ETEC “School Excellence” three years running; I am building an evidence hub that maps ETEC standards to Cognia and CIS, after leading Cognia readiness.</span></span></li>
         <li><span><span class="ar"><b>إدارة المشاريع في المدرسة:</b> أطبّق أدوات PMP في الحوكمة والتخطيط والسلامة، وأشرحها للميدان في سلسلة «PMP في المدرسة».</span><span class="en"><b>Project management in school:</b> I apply PMP tools to governance, planning and safety, and explain them in my “PMP in School” series.</span></span></li>
         <li><span><span class="ar"><b>صناعة القادة:</b> صممت منهجًا سنويًا لإعداد القادة من الطلاب، وأقود فرقًا من المعلمين والإداريين منذ 2012.</span><span class="en"><b>Building leaders:</b> designed a yearly student leadership curriculum, and have led teams of teachers and administrators since 2012.</span></span></li>
-        <li><span><span class="ar"><b>إدارة مالية وتشغيلية:</b> أدير مالية مؤسسة كاملة: الاشتراكات والضريبة والتسويات البنكية وتوزيع الأرباح، بأنظمة صممتها.</span><span class="en"><b>Financial & operational stewardship:</b> I run a full organisation's finances — subscriptions, VAT, bank reconciliation, profit distribution — on systems I designed.</span></span></li>
+        <li><span><span class="ar"><b>إدارة مالية وتشغيلية:</b> أدير مالية مؤسسة كاملة: التسعير والتحصيل والتسويات والضريبة وتخطيط السيولة، بأنظمة صممتها.</span><span class="en"><b>Financial & operational stewardship:</b> I run a full organisation's finances — pricing, collections, reconciliation, VAT and cash-flow planning — on systems I designed.</span></span></li>
         <li><span><span class="ar"><b>تحول رقمي بلا مورّد خارجي:</b> الجداول والمناوبات ومتابعة السلوك والتقارير تعمل على أدوات بنيتها، فتوفّر المدرسة الوقت والتكلفة.</span><span class="en"><b>Digital transformation without a vendor:</b> timetables, duties, behaviour tracking and reports run on tools I built, saving time and cost.</span></span></li>
         <li><span><span class="ar"><b>تواصل مؤثر:</b> عروض وورش وفيديوهات من إعدادي وتقديمي بالعربية والإنجليزية، وثلاث سلاسل أسبوعية على لينكدإن وباختصار تربوي.</span><span class="en"><b>Influential communication:</b> talks, workshops and videos I write and present in Arabic and English, plus three weekly series on LinkedIn and Bi5tesar Educational.</span></span></li>
       </ul>
@@ -591,15 +600,15 @@ body[data-tab="series"]{--brand:#7E8F3E;--tint:#5F6E28;--band2:#1F2412}
 .sr-marq{position:relative;overflow:hidden;border-radius:18px;background:#191c10;padding:14px 0;margin-top:18px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
 .sr-row{display:flex;gap:12px;width:max-content;animation:srmove 80s linear infinite}
 .sr-row+.sr-row{margin-top:12px;animation-direction:reverse;animation-duration:95s}
-.sr-marq:hover .sr-row{animation-play-state:paused}
-.sr-row img{height:150px;width:auto;border-radius:10px;display:block;box-shadow:0 6px 18px rgba(0,0,0,.35)}
+.sr-marq:hover .sr-row,.sr-marq.off .sr-row{animation-play-state:paused}
+.sr-row img{height:150px;width:auto;background:#23261a;border-radius:10px;display:block;box-shadow:0 6px 18px rgba(0,0,0,.35)}
 @keyframes srmove{to{transform:translateX(50%)}}
 html[lang="en"] .sr-row{animation-name:srmoveL}
 @keyframes srmoveL{to{transform:translateX(-50%)}}
 .sr-list{display:grid;gap:22px;margin-top:22px}
 .sr-card{--c:#D8881F;position:relative;display:grid;grid-template-columns:minmax(220px,340px) 1fr;gap:clamp(18px,3vw,40px);align-items:center;border-radius:22px;padding:clamp(18px,3vw,34px);background:radial-gradient(120% 140% at 85% 0%,color-mix(in srgb,var(--c) 26%,#20231a) 0%,#16180f 62%);color:#F3F0E6;overflow:hidden;isolation:isolate;box-shadow:0 18px 50px rgba(20,22,10,.22)}
-.sr-card::after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 40%,rgba(255,255,255,.07) 50%,transparent 60%);transform:translateX(-120%);animation:srshine 7s ease-in-out infinite;pointer-events:none;z-index:-1}
-@keyframes srshine{55%,100%{transform:translateX(120%)}}
+.sr-card::after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 40%,rgba(255,255,255,.07) 50%,transparent 60%);transform:translateX(-120%);pointer-events:none;z-index:-1}.sr-card.in::after{animation:srshine 2.2s ease-out .3s 1 both}
+@keyframes srshine{to{transform:translateX(120%)}}
 .sr-reel{position:relative;aspect-ratio:4/5;perspective:900px}
 .sr-reel img{position:absolute;inset:0;margin:auto;max-height:100%;max-width:70%;width:auto;height:auto;object-fit:contain;border-radius:14px;box-shadow:0 20px 40px rgba(0,0,0,.45);transition:transform .9s cubic-bezier(.2,.8,.2,1),opacity .9s,filter .9s;will-change:transform}
 .sr-reel img[data-p="0"]{transform:translateX(0) rotate(0) scale(1);z-index:3;opacity:1}
@@ -608,7 +617,7 @@ html[lang="en"] .sr-row{animation-name:srmoveL}
 .sr-reel img[data-p="3"]{transform:translateY(6%) scale(.72);z-index:0;opacity:0;transition-duration:.45s}
 .sr-body{display:grid;gap:12px;min-width:0}
 .sr-tag{display:inline-flex;align-items:center;gap:8px;font-size:13px;color:color-mix(in srgb,var(--c) 70%,#fff);letter-spacing:.04em}
-.sr-tag i{width:8px;height:8px;border-radius:50%;background:var(--c);box-shadow:0 0 0 0 var(--c);animation:srpulse 2.2s infinite}
+.sr-tag i{width:8px;height:8px;border-radius:50%;background:var(--c);box-shadow:0 0 0 0 var(--c);animation:srpulse 2.2s 3}
 @keyframes srpulse{70%{box-shadow:0 0 0 9px transparent}100%{box-shadow:0 0 0 0 transparent}}
 .sr-card h3{margin:0;font:700 clamp(26px,3.4vw,40px)/1.15 var(--f-display);color:#fff}
 html[lang="en"] .sr-card h3{font-family:var(--f-latin)}
@@ -637,9 +646,9 @@ html[lang="en"] .sr-card h3{font-family:var(--f-latin)}
     <h2><span class="ar">من البحث والدرس الجامعي… إلى الميدان كل أسبوع</span><span class="en">From research and the lecture hall to the school, every week</span></h2>
     <p><span class="ar">أكتب وأصمّم ثلاث سلاسل على لينكدإن ضمن «باختصار تربوي»: رقم موثّق من دراسة محكّمة، ودرس من مقررات الماجستير يتحوّل إلى خطوات عمل، وأداة من إدارة المشاريع بمثال مدرسي. كل حلقة تمرّ بجولات تحكيم مستقلة قبل نشرها.</span><span class="en">I write and design three LinkedIn series under Bi5tesar Educational: a verified number from peer-reviewed research, a Master's lesson turned into practical steps, and a project-management tool with a school example. Every episode passes independent review rounds before it is published.</span></p>
     <div class="sr-kpis">
-      <div class="sr-kpi"><b data-count="93">93</b><span><span class="ar">حلقة مُعدّة</span><span class="en">episodes produced</span></span></div>
+      <div class="sr-kpi"><b data-count="93">93</b><span><span class="ar">حلقة مُعدّة للموسم، تُنشر تباعًا</span><span class="en">episodes written for the season, released weekly</span></span></div>
       <div class="sr-kpi"><b data-count="3">3</b><span><span class="ar">حلقات في الأسبوع</span><span class="en">episodes a week</span></span></div>
-      <div class="sr-kpi"><b data-count="14">14</b><span><span class="ar">مقررًا من الماجستير</span><span class="en">Master's courses</span></span></div>
+      <div class="sr-kpi"><b data-count="13">13</b><span><span class="ar">مقررًا من الماجستير</span><span class="en">Master's courses</span></span></div>
       <div class="sr-kpi"><b data-count="11">11</b><span><span class="ar">أداة PMP في الموسم الأول</span><span class="en">PMP tools in season 1</span></span></div>
     </div>
   </div>
@@ -653,8 +662,7 @@ html[lang="en"] .sr-card h3{font-family:var(--f-latin)}
         <p><span class="ar">رقم واحد من دراسة محكّمة، عالمية أو سعودية، ومعناه للمعلم وولي الأمر في سطور، مع المرجع في أول تعليق.</span><span class="en">One number from a peer-reviewed study, global or Saudi, and what it means for teachers and parents, with the source in the first comment.</span></p>
         <div class="sr-meta"><span><b>31</b> <span class="ar">حلقة</span><span class="en">episodes</span></span><span><span class="ar">أكتوبر 2026 – مايو 2027</span><span class="en">Oct 2026 – May 2027</span></span><span><span class="ar">غلاف بياني لكل حلقة</span><span class="en">a data cover per episode</span></span></div>
         <ul class="sr-eps"><li><b>01</b><span class="ar">قرأ الدرس ثلاث مرات… وتبخّر نصفه</span><span class="en">Read it three times… and half evaporated</span></li><li><b>09</b><span class="ar">القصة قبل النوم… درس خفي</span><span class="en">The bedtime story… a hidden lesson</span></li><li><b>14</b><span class="ar">الشاهد الصامت… يملك نصف الحل</span><span class="en">The silent bystander holds half the solution</span></li></ul>
-        <div class="sr-prog"><i data-w="100"></i></div>
-        <div class="sr-cta"><a class="pri" href="series/tarbawi/"><span class="ar">تصفّح الحلقات</span><span class="en">Browse episodes</span> ←</a></div>
+        <div class="sr-cta"><a class="pri" href="series/tarbawi/"><span class="ar">تصفّح الحلقات</span><span class="en">Browse episodes (Arabic)</span> ←</a></div>
       </div>
     </article>
     <article class="sr-card" style="--c:#9CB06F" data-reel="series/uni/img/t{n}.webp" data-start="1">
@@ -663,10 +671,9 @@ html[lang="en"] .sr-card h3{font-family:var(--f-latin)}
         <span class="sr-tag"><i></i><span class="ar">كل ثلاثاء · من الماجستير إلى الممارسة</span><span class="en">Every Tuesday · from the MA to practice</span></span>
         <h3><span class="ar">من الجامعة إلى المدرسة</span><span class="en">From University to School</span></h3>
         <p><span class="ar">ما أتعلمه في ماجستير القيادة التربوية بجامعة دار الحكمة، مقررًا بعد مقرر، يتحوّل إلى أربع خطوات عملية وسؤال للقائد، مع البحث الذي يسنده.</span><span class="en">What I learn in the Educational Leadership MA at Dar Al-Hekma University, course by course, turned into four practical steps and a question for leaders, with the research behind it.</span></p>
-        <div class="sr-meta"><span><b>31</b> <span class="ar">حلقة</span><span class="en">episodes</span></span><span><b>14</b> <span class="ar">مقررًا</span><span class="en">courses</span></span><span><span class="ar">من القاعة · البحث · الخطوات · القائد</span><span class="en">Lecture · research · steps · leader</span></span></div>
+        <div class="sr-meta"><span><b>31</b> <span class="ar">حلقة</span><span class="en">episodes</span></span><span><b>13</b> <span class="ar">مقررًا</span><span class="en">courses</span></span><span><span class="ar">من القاعة · البحث · الخطوات · القائد</span><span class="en">Lecture · research · steps · leader</span></span></div>
         <ul class="sr-eps"><li><b>01</b><span class="ar">التحول يبدأ بتمكين المعلم</span><span class="en">Transformation starts with empowering teachers</span></li><li><b>02</b><span class="ar">اجتماع القسم… مجتمع تعلّم مهني</span><span class="en">The department meeting as a learning community</span></li><li><b>03</b><span class="ar">سُلّم التقدير… قبل المهمة لا بعد الدرجة</span><span class="en">Rubrics before the task, not after the grade</span></li></ul>
-        <div class="sr-prog"><i data-w="100"></i></div>
-        <div class="sr-cta"><a class="pri" href="series/uni/"><span class="ar">تصفّح الحلقات</span><span class="en">Browse episodes</span> ←</a></div>
+        <div class="sr-cta"><a class="pri" href="series/uni/"><span class="ar">تصفّح الحلقات</span><span class="en">Browse episodes (Arabic)</span> ←</a></div>
       </div>
     </article>
     <article class="sr-card" style="--c:#E0662C" data-reel="series/pmp/img/t/pmp-ep{n}.webp" data-start="1">
@@ -677,8 +684,7 @@ html[lang="en"] .sr-card h3{font-family:var(--f-latin)}
         <p><span class="ar">أدوات إدارة المشاريع الاحترافية، من ميثاق المشروع ومصفوفة RACI إلى المسار الحرج والقيمة المكتسبة، مطبّقة على مبادرات مدرسية حقيقية الشكل.</span><span class="en">Professional project-management tools, from the project charter and RACI to the critical path and earned value, applied to realistic school initiatives.</span></p>
         <div class="sr-meta"><span><b>31</b> <span class="ar">حلقة</span><span class="en">episodes</span></span><span><b>2</b> <span class="ar">موسمان</span><span class="en">seasons</span></span><span><span class="ar">صاحب شهادة PMP</span><span class="en">by a PMP holder</span></span></div>
         <ul class="sr-eps"><li><b>02</b><span class="ar">ميثاق المشروع</span><span class="en">Project charter</span></li><li><b>05</b><span class="ar">مصفوفة RACI</span><span class="en">RACI matrix</span></li><li><b>18</b><span class="ar">القيمة المكتسبة</span><span class="en">Earned value</span></li></ul>
-        <div class="sr-prog"><i data-w="100"></i></div>
-        <div class="sr-cta"><a class="pri" href="series/pmp/"><span class="ar">تصفّح الحلقات</span><span class="en">Browse episodes</span> ←</a></div>
+        <div class="sr-cta"><a class="pri" href="series/pmp/"><span class="ar">تصفّح الحلقات</span><span class="en">Browse episodes (Arabic)</span> ←</a></div>
       </div>
     </article>
   </div>
@@ -688,7 +694,7 @@ html[lang="en"] .sr-card h3{font-family:var(--f-latin)}
 (function(){
   var RM=false;try{RM=matchMedia("(prefers-reduced-motion: reduce)").matches}catch(e){}
   var pad=function(n){return(n<10?"0":"")+n};
-  function rowHTML(list){var h="";list.forEach(function(s){h+='<img src="'+s+'" alt="" loading="lazy" decoding="async">'});return h+h}
+  function rowHTML(list){var h="";list.forEach(function(s){h+='<img src="'+s+'" alt="" decoding="async" width="120" height="150">'});return h+h}
   var a=[],b=[];
   for(var i=1;i<=31;i++){ (i%2?a:b).push("series/tarbawi/t/ep"+pad(i)+".webp"); (i%2?b:a).push("series/pmp/img/t/pmp-ep"+pad(i)+".webp"); (i%3?a:b).push("series/uni/img/t"+pad(i)+".webp"); }
   var r1=document.getElementById("srRow1"),r2=document.getElementById("srRow2");
@@ -705,12 +711,13 @@ html[lang="en"] .sr-card h3{font-family:var(--f-latin)}
     function step(){imgs.forEach(function(im){im.dataset.p=(+im.dataset.p+3)%4});
       var back=imgs.filter(function(im){return im.dataset.p==="3"})[0];idx++;
       setTimeout(function(){var n=order[(idx+3)%order.length];back.src=pat.replace("{n}",pad(n))},950)}
-    card._play=function(){if(RM||timer)return;timer=setInterval(step,3200+Math.random()*800)};
-    card._stop=function(){clearInterval(timer);timer=null};
+    var ci=[].indexOf.call(document.querySelectorAll('.sr-card'),card);card._play=function(){if(RM||timer||card._wait)return;card._wait=setTimeout(function(){card._wait=null;timer=setInterval(step,4200)},ci*1400)};
+    card._stop=function(){clearInterval(timer);timer=null;clearTimeout(card._wait);card._wait=null};
     card.addEventListener("mouseenter",function(){card._stop()});card.addEventListener("mouseleave",function(){if(!document.getElementById("p-series").hidden)card._play()});
   });
+  try{var mq=document.querySelector(".sr-marq");new IntersectionObserver(function(es){es.forEach(function(e){mq.classList.toggle("off",!e.isIntersecting)})}).observe(mq)}catch(e){}
   function onShow(){fill();var cards=document.querySelectorAll(".sr-card");
-    cards.forEach(function(c){c._play&&c._play();c.querySelectorAll(".sr-prog i").forEach(function(p){setTimeout(function(){p.style.width=p.dataset.w+"%"},300)})});
+    cards.forEach(function(c){c.classList.add("in");c._play&&c._play();c.querySelectorAll(".sr-prog i").forEach(function(p){setTimeout(function(){p.style.width=p.dataset.w+"%"},300)})});
     if(!RM)document.querySelectorAll("#p-series [data-count]").forEach(function(el){var to=+el.dataset.count,t0=null;function f(ts){if(!t0)t0=ts;var k=Math.min(1,(ts-t0)/1100);el.textContent=Math.round(to*(1-Math.pow(1-k,3)));if(k<1)requestAnimationFrame(f)}requestAnimationFrame(f)})}
   function onHide(){document.querySelectorAll(".sr-card").forEach(function(c){c._stop&&c._stop()})}
   var panel=document.getElementById("p-series"),was=!panel.hidden;
@@ -777,7 +784,7 @@ html[lang="en"] .sr-card h3{font-family:var(--f-latin)}
       <span><span class="ar">مشرف الأمن والسلامة</span><span class="en">Health & Safety lead</span></span>
       <span><span class="ar">التميز المدرسي 2024 · 2025 · 2026</span><span class="en">School Excellence 2024 · 2025 · 2026</span></span>
     </div>
-    <p><span class="ar">مدرسة دولية من Early Years حتى Year 13 بقسمين للبنين والبنات، تحت إشراف التعليم الخاص بوزارة التعليم. بعد عامين في إدارتها اخترت منصب الوكيل لأُتمّ الماجستير، مع استمراري في قيادة تطوير المدرسة وتحوّلها الرقمي، وما زلت قائد المدرسة في سجلات الوزارة.</span><span class="en">An international school from Early Years to Year 13 with boys' and girls' sections, under the MOE Private Education department. After two years as Principal I chose the Vice Principal role to complete my Master's, while continuing to lead the school's development and digital transformation; I remain the school leader of record with the Ministry.</span></p>
+    <p><span class="ar">مدرسة دولية من Early Years حتى Year 13 بقسمين للبنين والبنات، تحت إشراف التعليم الخاص بوزارة التعليم. بعد عامين في إدارتها اخترت منصب الوكيل لأُتمّ الماجستير، مع استمراري في قيادة تطوير المدرسة وتحوّلها الرقمي.</span><span class="en">An international school from Early Years to Year 13 with boys' and girls' sections, under the MOE Private Education department. After two years as Principal I chose the Vice Principal role to complete my Master's, while continuing to lead the school's development and digital transformation.</span></p>
   </div>
   <div class="grid" id="g-nahda-award"></div>
   <button class="cta" data-go="season"><span><span class="ar">مستجدات العام 2026–2027: الحوكمة، والاعتماد، والسلامة، والمعلمون، والأسر</span><span class="en">What's new in 2026–27: governance, accreditation, safety, teachers and families</span></span><b><span class="ar">الموسم الحالي ←</span><span class="en">This season →</span></b></button>
@@ -970,8 +977,8 @@ const D={
  ["وثائق رسمية وجداول اختبارات","Official documents & exam pages","قوالب شهادات بصيغ الوزارة، وصفحات جداول اختبارات ثنائية اللغة لأولياء الأمور، وتقارير نتائج.","MOE-format certificate templates, bilingual exam-timetable pages for parents, and results reports.","","",["وثائق"],["Documents"],"done"]
 ],
 "g-exp":[
- ["الإدارة المالية والمحاسبية","Financial & accounting management","أدير مالية أنجال منذ توليت إدارتها: تسعير الاشتراكات ودورات تحصيلها، والتسوية بين التحويلات البنكية والنقد، وحسابين منفصلين للتشغيل وللادخار والرواتب، وتوزيع الأرباح على الشركاء، وتخطيط سيولة أشهر الصيف بلا دخل.","I have run Anjaal's finances since becoming GM: subscription pricing and collection cycles, reconciling bank transfers and cash, separate operating and savings/payroll accounts, partner profit distribution, and liquidity planning for income-free summer months.","أُعدّ ضريبة القيمة المضافة ربع السنوية ضمن إقرار موحّد لعدة منشآت، وأفصل المحصّل نقدًا عن المحوّل بنكيًا.","I prepare quarterly VAT within a consolidated return for several establishments, separating cash and bank collections.",["مالية","ضريبة","سيولة"],["Finance","VAT","Cash flow"],"sys",1],
- ["تصميم أنظمة المتابعة المالية والحضور","Designing finance & attendance tracking systems","نظام على Google Sheets: ملف رئيسي خاص بي ولوحة مالية، وملف حضور واشتراكات لكل معلم. أعتمد التحويل في الملف الرئيسي فيظهر تلقائيًا عند المعلم دون أن يرى المجاميع، ويُتتبَّع النقد حسب من سلّمه.","A Google Sheets system: a private master file with a finance dashboard, and an attendance & subscription file per teacher. An approved transfer appears automatically in the teacher's file without exposing totals, and cash is traced to whoever handed it over.","لوحة تحليلية لاستبقاء الطلاب والمجموعات والمصروفات وتوزيع الأرباح ومقارنة أداء المعلمين.","An analytics dashboard for retention, groups, expenses, profit distribution and teacher comparison.",["حضور","لوحات","صلاحيات"],["Attendance","Dashboards","Permissions"],"sys"],
+ ["الإدارة المالية والمحاسبية","Financial & accounting management","أدير مالية أنجال منذ توليت إدارتها: تسعير الاشتراكات ودورات تحصيلها، والتسويات، وتخطيط السيولة على مدار العام.","I have run Anjaal's finances since becoming GM: subscription pricing and collection cycles, reconciliation, and year-round cash-flow planning.","أُعدّ إقرارات ضريبة القيمة المضافة ربع السنوية.","I prepare quarterly VAT within a consolidated return for several establishments, separating cash and bank collections.",["مالية","ضريبة","سيولة"],["Finance","VAT","Cash flow"],"sys",1],
+ ["تصميم أنظمة المتابعة المالية والحضور","Designing finance & attendance tracking systems","نظام على Google Sheets: ملف رئيسي خاص بي ولوحة مالية، وملف حضور واشتراكات لكل معلم. أعتمد التحويل في الملف الرئيسي فيظهر تلقائيًا عند المعلم دون أن يرى المجاميع، ويُتتبَّع النقد حسب من سلّمه.","A Google Sheets system: a private master file with a finance dashboard, and an attendance & subscription file per teacher. An approved transfer appears automatically in the teacher's file without exposing totals, and cash is traced to whoever handed it over.","لوحة تحليلية لاستبقاء الطلاب والمجموعات والمصروفات.","An analytics dashboard for student retention, groups and expenses.",["حضور","لوحات","صلاحيات"],["Attendance","Dashboards","Permissions"],"sys"],
  ["صناعة القادة","Building leaders","من منهج «مسار القائد» لطلاب الثانوية، إلى سنوات في إعداد فرق المعلمين والإداريين في أنجال منذ 2012، إلى مقرر «القيادة والتطوير المهني للمعلم» في الماجستير.","From the Leader Pathway for secondary students, to developing teams of teachers and administrators at Anjaal since 2012, to my Master's course on leadership and teacher professional development.","","",["قيادة","تطوير مهني"],["Leadership","PD"],"done"],
  ["تطوير العروض التقديمية","Presentation development","أصمم العروض وأقدّمها بنفسي: «علامات الساعة الكبرى» (60 شريحة)، و«البناء العقدي للجيل الصاعد»، وعرض الوعي الرقمي (25 شريحة)، وترجمة عرض الوزارة للسلوك (48 شريحة)، وعروض الماجستير ومنها الإطار الوطني للمؤهلات.","I design and present decks myself: “The Major Signs of the Hour” (60 slides), “Building Belief in the Rising Generation”, Digital Awareness (25 slides), the MOE conduct deck in English (48 slides), and Master's presentations including the National Qualifications Framework.","فكرة واحدة لكل شريحة، والصورة تقود النص، وبهوية الجهة دائمًا.","One idea per slide, image-led, always in the organisation's identity.",["تصميم","تقديم"],["Design","Presenting"],"done"],
  ["إدارة المشاريع في المدرسة (PMP)","Project management in school (PMP)","أعامل المبادرات المدرسية كمشاريع: ميثاق ونطاق وأصحاب مصلحة ومخاطر ومراحل. بهذه العقلية بنيت إطار الحوكمة والخطة التشغيلية وخطة الإخلاء، وأشرحها للميدان في سلسلة «PMP في المدرسة» كل خميس منذ أكتوبر 2026.","I run school initiatives as projects: charter, scope, stakeholders, risks and phases. That mindset shaped the governance framework, the operational plan and the evacuation plan, and I explain it every Thursday since October 2026 in “PMP in School”.","من الحلقات: ميثاق المشروع المدرسي.","Episodes include: the school project charter.",["PMP","حوكمة","مخاطر"],["PMP","Governance","Risk"],"done"],
@@ -1137,7 +1144,7 @@ const EVID=[
  ["E-12","dah",["بحث القيادة التكنولوجية والذكاء الاصطناعي","Research: tech leadership & AI"],["بحث علمي","Research"],["2026","2026"],["استبانة · دراسة استطلاعية · إفادة مكتبة الملك فهد","Questionnaire · pilot · King Fahd Library certificate"],["منهجية بحثية مكتملة","A complete research methodology"]],
  ["E-13","nahda",["سجلات المدير","The principal's records"],["سجلات إدارية","Admin records"],["2024–2025","2024–25"],["نحو 25 سجلًا منظمًا","~25 organised records"],["حوكمة وتوثيق يسهّلان التسليم","Governance and handover-ready records"]],
  ["E-14","nahda",["إطار حوكمة نهضة","Nahda governance framework"],["وثيقة حوكمة","Governance document"],["2026–2027","2026–27"],["أدوار وصلاحيات ولجان ومساءلة","Roles, authority, committees, accountability"],["وضوح القرار ومن يملكه","Clarity on decisions and who owns them"]],
- ["E-15","nahda",["الخطة التشغيلية 1448هـ","Operational plan 1448"],["خطة بنموذج الوزارة","MOE-format plan"],["2026–2027","2026–27"],["قسم البنين · بصفتي قائد المدرسة","Boys' section · as school leader of record"],["ترجمة الأهداف إلى مبادرات ومؤشرات","Goals turned into initiatives and indicators"]],
+ ["E-15","nahda",["الخطة التشغيلية 1448هـ","Operational plan 1448"],["خطة بنموذج الوزارة","MOE-format plan"],["2026–2027","2026–27"],["قسم البنين","Boys' section"],["ترجمة الأهداف إلى مبادرات ومؤشرات","Goals turned into initiatives and indicators"]],
  ["E-16","nahda",["خطة الإخلاء والطوارئ","Evacuation & emergency plan"],["خطة سلامة","Safety plan"],["معتمدة أغسطس 2026","Approved Aug 2026"],["نسخة تشغيلية وأخرى موسّعة · إقرار المعلمين","Short and extended versions · staff sign-off"],["الجاهزية والمساءلة في السلامة","Safety readiness and accountability"]],
  ["E-17","nahda",["منصة شواهد الاعتماد","Accreditation evidence hub"],["نظام رقمي","Digital system"],["2026","2026"],["ثنائية اللغة · ربط معايير ETEC وCognia وCIS · ملف إنجاز لكل معلم","Bilingual · ETEC–Cognia–CIS crosswalk · a portfolio per teacher"],["جودة مبنية على الأدلة لا على الانطباع","Quality built on evidence, not impressions"]],
  ["E-18","dah",["«موسم التحدي: تعلّم بروح الفريق»","“Challenge Season”"],["مشروع تفكير تصميمي","Design-thinking project"],["2026","2026"],["مشروع جماعي · عمل ميداني في المدرسة","Group project · fieldwork at school"],["قيادة الإبداع والتغيير عمليًا","Leading creativity and change in practice"]],
@@ -1167,7 +1174,7 @@ const SCENES=[
   [["المدرسة ضمن إعلان تعليم جدة للمدارس الدولية المتميزة 2026","Listed in Jeddah Education's 2026 excellence announcement"],"done"]],1,"https://www.linkedin.com/feed/update/urn:li:activity:7523619656197337089/"],
  ["#7F2345",["الحوكمة والتخطيط","Governance & planning"],["من الاجتهاد إلى أنظمة مكتوبة","From good intentions to written systems"],["أبني هذا العام البنية التي تجعل القرار واضحًا والتنفيذ قابلًا للمتابعة.","This year I am building the structure that makes decisions clear and delivery trackable."],[
   [["إطار حوكمة نهضة 2026–2027: أدوار وصلاحيات ولجان، يُراجَع على عدة جولات","Nahda governance framework 2026–27: roles, authority and committees, reviewed in several rounds"],"wip"],
-  [["الخطة التشغيلية 1448هـ لقسم البنين، بصفتي قائد المدرسة في سجلات الوزارة","Operational plan 1448 for the boys' section, as school leader of record"],"wip"],
+  [["الخطة التشغيلية 1448هـ لقسم البنين","Operational plan 1448 for the boys' section"],"wip"],
   [["خطة النشاط الطلابي «نبض نهضة»، مبنية على تقويم الإرشاد وسهلة التنفيذ على المعلمين","Student activity plan “Nahda Pulse”, built on the guidance calendar and easy for teachers to run"],"wip"],
   [["دليل الموظفين 2026–2027، وميثاق ومدونة سلوك المعلم بالعربية والإنجليزية","Staff Handbook 2026–27, and a teacher charter & code of conduct in Arabic and English"],"wip"]]],
  ["#5E6F8C",["الجودة والاعتماد","Quality & accreditation"],["شواهد تُرى، لا انطباعات تُروى","Evidence you can see, not impressions"],["منصة واحدة يرفع فيها كل معلم شواهده، وتراها كل جهة اعتماد بمعاييرها.","One hub where every teacher files evidence, and each accreditor sees it against its own standards."],[
@@ -1275,6 +1282,8 @@ function show(t,scroll){
   tabs.forEach(b=>b.setAttribute("aria-selected",b.dataset.t===t));
   document.querySelectorAll(".panel").forEach(p=>p.hidden=p.id!=="p-"+t);
   document.body.dataset.tab=t;
+  try{const tb=tabs.find(b=>b.dataset.t===t);tb&&tb.scrollIntoView({inline:"center",block:"nearest",behavior:"smooth"})}catch(e){}
+  requestAnimationFrame(()=>{const p=document.getElementById("p-"+t);p&&p.querySelectorAll(".rv:not(.in)").forEach((e,i)=>{if(e.getBoundingClientRect().top<innerHeight*1.15){e.style.setProperty("--d",Math.min(i,8)*70+"ms");e.classList.add("in")}})});
   try{history.replaceState(null,"","#"+t)}catch(e){}
   if(scroll){const top=document.querySelector(".tabs").getBoundingClientRect().top+scrollY;window.scrollTo({top,behavior:"smooth"})}
 }
