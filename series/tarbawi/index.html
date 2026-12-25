@@ -1,8 +1,14 @@
-<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<!doctype html>
+<html lang="ar" dir="rtl"><head>
 <meta charset="utf-8">
-<title>باختصار تربوي 1–31</title>
-<meta name="claude:search" content="صفحة لحلقات سلسلة «باختصار تربوي» من 1 إلى 31 (أكتوبر 2026 – مايو 2027)، المنشورة منها والجاهزة. لكل حلقة غلافها ونص منشور لينكدإن والمراجع وتعليق الجواب وسكربت الفيديو وسجل التحقق. تصميم داكن زيتوني بلمسات برتقالية، مع شريط حلقات أفقي. تقويم محتوى ومسودة نشر.">
-<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>باختصار تربوي · الحلقات 1–31 | عبدالرحمن مرزوق</title>
+<meta name="description" content="سلسلة أسبوعية على لينكدإن: رقم موثّق من دراسة محكّمة ومعناه للمعلم وولي الأمر.">
+<meta property="og:title" content="باختصار تربوي · الحلقات 1–31 | عبدالرحمن مرزوق"><meta property="og:description" content="سلسلة أسبوعية على لينكدإن: رقم موثّق من دراسة محكّمة ومعناه للمعلم وولي الأمر.">
+<meta property="og:url" content="https://ar-marzoq.github.io/cv/series/tarbawi/"><meta property="og:image" content="https://ar-marzoq.github.io/cv/og.jpg"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23095283'/%3E%3Ctext x='32' y='44' font-size='34' text-anchor='middle' fill='%23F7941D' font-family='Arial' font-weight='700'%3E%D8%B9%3C/text%3E%3C/svg%3E">
+<style>:root{color-scheme:light}body{margin:0}img{max-width:100%}</style>
+</head><body>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
@@ -51,7 +57,7 @@ th{color:var(--mut);font-weight:600}
 <header class="band"><div class="wrap">
 <h1>باختصار تربوي · الحلقات 1–31</h1>
 <p>سلسلة أسبوعية على لينكدإن كل أحد: رقم موثّق من دراسة محكّمة، ومعناه للمعلم وولي الأمر في سطور. الحلقات 1–8 منشورة (25 أكتوبر – 13 ديسمبر 2026)، والبقية قادمة حتى مايو 2027.</p>
-<p>كل حلقة تمرّ بجولات تحكيم مستقلة: الأرقام والمراجع، ثم اللغة والسياق السعودي، ثم التصميم. <a href="../../" style="color:#F2C14E">← العودة إلى ملف الإنجاز</a></p>
+<p>كل حلقة تمرّ بجولات تحكيم مستقلة: الأرقام والمراجع، ثم اللغة والسياق السعودي، ثم التصميم.</p>
 <nav class="strip" id="strip" aria-label="الحلقات"></nav>
 </div></header>
 <main id="list"><p class="band">جارٍ تحميل الحلقات…</p></main>
@@ -60,7 +66,7 @@ th{color:var(--mut);font-weight:600}
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const pad=n=>String(n).padStart(2,'0');
 fetch('eps.json').then(r=>r.json()).then(eps=>{
-  const img=(e,cls)=>e.nocover?`<div class="ph">${e.ep}</div>`:`<img src="covers/cover-ep${pad(e.ep)}.jpg" alt="${cls?'غلاف الحلقة '+e.ep+': '+esc(e.title):''}" loading="lazy">`;
+  const img=(e,cls)=>e.nocover?`<div class="ph">${e.ep}</div>`:`<img width="1080" height="1920" src="covers/cover-ep${pad(e.ep)}.jpg" alt="${cls?'غلاف الحلقة '+e.ep+': '+esc(e.title):''}" loading="lazy">`;
   const box=(t,c,raw)=>c?`<details><summary>${t}</summary><div${raw?' class="t"':''}>${raw?c:esc(c)}</div></details>`:'';
   document.getElementById('strip').innerHTML=eps.map(e=>`<a href="#ep${e.ep}">${img(e)}<b>الحلقة ${e.ep}</b><br>${esc(e.date)}</a>`).join('');
   document.getElementById('list').innerHTML=eps.map(e=>`
@@ -84,4 +90,4 @@ document.addEventListener('click',ev=>{const b=ev.target.closest('.copy');if(!b)
 </script>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 
-</body></html>
+<a href="../../" id="backcv" aria-label="العودة إلى ملف الإنجاز" style="position:fixed;bottom:16px;inset-inline-start:16px;z-index:9999;background:#095283;color:#fff;font:600 14px/1 system-ui,sans-serif;padding:11px 16px;border-radius:999px;text-decoration:none;box-shadow:0 6px 20px rgba(0,0,0,.25)">← ملف الإنجاز</a></body></html>
