@@ -1,0 +1,138 @@
+<style>
+body[data-tab="series"]{--brand:#7E8F3E;--tint:#5F6E28;--band2:#1F2412}
+.sr-intro{display:grid;gap:10px}
+.sr-kpis{display:flex;flex-wrap:wrap;gap:10px;margin-top:6px}
+.sr-kpi{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);border-radius:14px;padding:10px 16px;color:#fff;min-width:118px}
+.sr-kpi b{display:block;font:700 clamp(24px,3vw,32px)/1.1 var(--f-body);font-variant-numeric:tabular-nums}
+.sr-kpi span{font-size:13px;color:rgba(255,255,255,.82)}
+.sr-marq{position:relative;overflow:hidden;border-radius:18px;background:#191c10;padding:14px 0;margin-top:18px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
+.sr-row{display:flex;gap:12px;width:max-content;animation:srmove 80s linear infinite}
+.sr-row+.sr-row{margin-top:12px;animation-direction:reverse;animation-duration:95s}
+.sr-marq:hover .sr-row{animation-play-state:paused}
+.sr-row img{height:150px;width:auto;border-radius:10px;display:block;box-shadow:0 6px 18px rgba(0,0,0,.35)}
+@keyframes srmove{to{transform:translateX(50%)}}
+html[lang="en"] .sr-row{animation-name:srmoveL}
+@keyframes srmoveL{to{transform:translateX(-50%)}}
+.sr-list{display:grid;gap:22px;margin-top:22px}
+.sr-card{--c:#D8881F;position:relative;display:grid;grid-template-columns:minmax(220px,340px) 1fr;gap:clamp(18px,3vw,40px);align-items:center;border-radius:22px;padding:clamp(18px,3vw,34px);background:radial-gradient(120% 140% at 85% 0%,color-mix(in srgb,var(--c) 26%,#20231a) 0%,#16180f 62%);color:#F3F0E6;overflow:hidden;isolation:isolate;box-shadow:0 18px 50px rgba(20,22,10,.22)}
+.sr-card::after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 40%,rgba(255,255,255,.07) 50%,transparent 60%);transform:translateX(-120%);animation:srshine 7s ease-in-out infinite;pointer-events:none;z-index:-1}
+@keyframes srshine{55%,100%{transform:translateX(120%)}}
+.sr-reel{position:relative;aspect-ratio:4/5;perspective:900px}
+.sr-reel img{position:absolute;inset:0;margin:auto;max-height:100%;max-width:78%;width:auto;height:auto;object-fit:contain;border-radius:14px;box-shadow:0 20px 40px rgba(0,0,0,.45);transition:transform .9s cubic-bezier(.2,.8,.2,1),opacity .9s,filter .9s;will-change:transform}
+.sr-reel img[data-p="0"]{transform:translateX(0) rotate(0) scale(1);z-index:3;opacity:1}
+.sr-reel img[data-p="1"]{transform:translateX(-17%) rotate(-7deg) scale(.88);z-index:2;opacity:.85;filter:brightness(.72)}
+.sr-reel img[data-p="2"]{transform:translateX(17%) rotate(7deg) scale(.88);z-index:1;opacity:.85;filter:brightness(.72)}
+.sr-reel img[data-p="3"]{transform:translateY(8%) scale(.7);z-index:0;opacity:0}
+.sr-body{display:grid;gap:12px;min-width:0}
+.sr-tag{display:inline-flex;align-items:center;gap:8px;font-size:13px;color:color-mix(in srgb,var(--c) 70%,#fff);letter-spacing:.04em}
+.sr-tag i{width:8px;height:8px;border-radius:50%;background:var(--c);box-shadow:0 0 0 0 var(--c);animation:srpulse 2.2s infinite}
+@keyframes srpulse{70%{box-shadow:0 0 0 9px transparent}100%{box-shadow:0 0 0 0 transparent}}
+.sr-card h3{margin:0;font:700 clamp(26px,3.4vw,40px)/1.15 var(--f-display);color:#fff}
+html[lang="en"] .sr-card h3{font-family:var(--f-latin)}
+.sr-card p{margin:0;color:#D9D6C8;line-height:1.85;max-width:62ch}
+.sr-meta{display:flex;flex-wrap:wrap;gap:8px}
+.sr-meta span{border:1px solid rgba(255,255,255,.18);border-radius:999px;padding:5px 12px;font-size:13px;color:#ECEAE0;background:rgba(255,255,255,.05)}
+.sr-meta b{color:var(--c);font-variant-numeric:tabular-nums}
+.sr-eps{list-style:none;margin:2px 0 0;padding:0;display:grid;gap:6px}
+.sr-eps li{display:flex;gap:10px;align-items:baseline;font-size:14.5px;color:#E8E5DA}
+.sr-eps li b{flex:none;min-width:2.2em;color:var(--c);font-variant-numeric:tabular-nums}
+.sr-cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:6px}
+.sr-cta a{display:inline-flex;align-items:center;gap:8px;border-radius:999px;padding:11px 20px;font-weight:600;text-decoration:none;transition:transform .25s,background .25s}
+.sr-cta a.pri{background:var(--c);color:#1a1405}
+.sr-cta a.sec{border:1px solid rgba(255,255,255,.3);color:#fff}
+.sr-cta a:hover{transform:translateY(-2px)}
+.sr-cta a.pri:hover{background:color-mix(in srgb,var(--c) 80%,#fff)}
+.sr-prog{height:3px;border-radius:3px;background:rgba(255,255,255,.12);overflow:hidden;max-width:260px}
+.sr-prog i{display:block;height:100%;width:0;background:var(--c);transition:width 1.6s cubic-bezier(.2,.8,.2,1)}
+.sr-note{margin-top:14px;font-size:13px;color:var(--muted)}
+@media (max-width:760px){.sr-card{grid-template-columns:1fr}.sr-reel{max-width:300px;width:100%;margin:0 auto}.sr-row img{height:118px}}
+@media (prefers-reduced-motion:reduce){.sr-row,.sr-card::after,.sr-tag i{animation:none}.sr-reel img{transition:none}}
+</style>
+<section class="panel" id="p-series" role="tabpanel" hidden>
+  <div class="band sr-intro" data-mark="31">
+    <span class="eyebrow"><span class="ar">ثلاث سلاسل أسبوعية · موسم 2026–2027</span><span class="en">Three weekly series · 2026–27 season</span></span>
+    <h2><span class="ar">من البحث والدرس الجامعي… إلى الميدان كل أسبوع</span><span class="en">From research and the lecture hall to the school, every week</span></h2>
+    <p><span class="ar">أكتب وأصمّم ثلاث سلاسل على لينكدإن ضمن «باختصار تربوي»: رقم موثّق من دراسة محكّمة، ودرس من مقررات الماجستير يتحوّل إلى خطوات عمل، وأداة من إدارة المشاريع بمثال مدرسي. كل حلقة تمرّ بجولات تحكيم مستقلة قبل نشرها.</span><span class="en">I write and design three LinkedIn series under Bi5tesar Educational: a verified number from peer-reviewed research, a Master's lesson turned into practical steps, and a project-management tool with a school example. Every episode passes independent review rounds before it is published.</span></p>
+    <div class="sr-kpis">
+      <div class="sr-kpi"><b data-count="93">93</b><span><span class="ar">حلقة مُعدّة</span><span class="en">episodes produced</span></span></div>
+      <div class="sr-kpi"><b data-count="3">3</b><span><span class="ar">حلقات في الأسبوع</span><span class="en">episodes a week</span></span></div>
+      <div class="sr-kpi"><b data-count="14">14</b><span><span class="ar">مقررًا من الماجستير</span><span class="en">Master's courses</span></span></div>
+      <div class="sr-kpi"><b data-count="11">11</b><span><span class="ar">أداة PMP في الموسم الأول</span><span class="en">PMP tools in season 1</span></span></div>
+    </div>
+  </div>
+  <div class="sr-marq" aria-hidden="true"><div class="sr-row" id="srRow1"></div><div class="sr-row" id="srRow2"></div></div>
+  <div class="sr-list">
+    <article class="sr-card" style="--c:#E39A2F" data-reel="series/tarbawi/t/ep{n}.webp" data-start="1">
+      <div class="sr-reel"></div>
+      <div class="sr-body">
+        <span class="sr-tag"><i></i><span class="ar">كل أحد · بحث تربوي في رقم</span><span class="en">Every Sunday · research in one number</span></span>
+        <h3><span class="ar">باختصار تربوي</span><span class="en">Bi5tesar Educational</span></h3>
+        <p><span class="ar">رقم واحد من دراسة محكّمة، عالمية أو سعودية، ومعناه للمعلم وولي الأمر في سطور، مع المرجع في أول تعليق.</span><span class="en">One number from a peer-reviewed study, global or Saudi, and what it means for teachers and parents, with the source in the first comment.</span></p>
+        <div class="sr-meta"><span><b>31</b> <span class="ar">حلقة</span><span class="en">episodes</span></span><span><span class="ar">أكتوبر 2026 – مايو 2027</span><span class="en">Oct 2026 – May 2027</span></span><span><span class="ar">غلاف بياني لكل حلقة</span><span class="en">a data cover per episode</span></span></div>
+        <ul class="sr-eps"><li><b>01</b><span class="ar">قرأ الدرس ثلاث مرات… وتبخّر نصفه</span><span class="en">Read it three times… and half evaporated</span></li><li><b>09</b><span class="ar">القصة قبل النوم… درس خفي</span><span class="en">The bedtime story… a hidden lesson</span></li><li><b>14</b><span class="ar">الشاهد الصامت… يملك نصف الحل</span><span class="en">The silent bystander holds half the solution</span></li></ul>
+        <div class="sr-prog"><i data-w="100"></i></div>
+        <div class="sr-cta"><a class="pri" href="series/tarbawi/"><span class="ar">تصفّح الحلقات</span><span class="en">Browse episodes</span> ←</a></div>
+      </div>
+    </article>
+    <article class="sr-card" style="--c:#9CB06F" data-reel="series/uni/img/t{n}.webp" data-start="1">
+      <div class="sr-reel"></div>
+      <div class="sr-body">
+        <span class="sr-tag"><i></i><span class="ar">كل ثلاثاء · من الماجستير إلى الممارسة</span><span class="en">Every Tuesday · from the MA to practice</span></span>
+        <h3><span class="ar">من الجامعة إلى المدرسة</span><span class="en">From University to School</span></h3>
+        <p><span class="ar">ما أتعلمه في ماجستير القيادة التربوية بجامعة دار الحكمة، مقررًا بعد مقرر، يتحوّل إلى أربع خطوات عملية وسؤال للقائد، مع البحث الذي يسنده.</span><span class="en">What I learn in the Educational Leadership MA at Dar Al-Hekma University, course by course, turned into four practical steps and a question for leaders, with the research behind it.</span></p>
+        <div class="sr-meta"><span><b>31</b> <span class="ar">حلقة</span><span class="en">episodes</span></span><span><b>14</b> <span class="ar">مقررًا</span><span class="en">courses</span></span><span><span class="ar">من القاعة · البحث · الخطوات · القائد</span><span class="en">Lecture · research · steps · leader</span></span></div>
+        <ul class="sr-eps"><li><b>01</b><span class="ar">التحول يبدأ بتمكين المعلم</span><span class="en">Transformation starts with empowering teachers</span></li><li><b>02</b><span class="ar">اجتماع القسم… مجتمع تعلّم مهني</span><span class="en">The department meeting as a learning community</span></li><li><b>03</b><span class="ar">سُلّم التقدير… قبل المهمة لا بعد الدرجة</span><span class="en">Rubrics before the task, not after the grade</span></li></ul>
+        <div class="sr-prog"><i data-w="100"></i></div>
+        <div class="sr-cta"><a class="pri" href="series/uni/"><span class="ar">تصفّح الحلقات</span><span class="en">Browse episodes</span> ←</a></div>
+      </div>
+    </article>
+    <article class="sr-card" style="--c:#E0662C" data-reel="series/pmp/img/t/pmp-ep{n}.webp" data-start="1">
+      <div class="sr-reel"></div>
+      <div class="sr-body">
+        <span class="sr-tag"><i></i><span class="ar">كل خميس · أداة واحدة بمثال مدرسي</span><span class="en">Every Thursday · one tool, one school example</span></span>
+        <h3>PMP <span class="ar">في المدرسة</span><span class="en">in School</span></h3>
+        <p><span class="ar">أدوات إدارة المشاريع الاحترافية، من ميثاق المشروع ومصفوفة RACI إلى المسار الحرج والقيمة المكتسبة، مطبّقة على مبادرات مدرسية حقيقية الشكل.</span><span class="en">Professional project-management tools, from the project charter and RACI to the critical path and earned value, applied to realistic school initiatives.</span></p>
+        <div class="sr-meta"><span><b>31</b> <span class="ar">حلقة</span><span class="en">episodes</span></span><span><b>2</b> <span class="ar">موسمان</span><span class="en">seasons</span></span><span><span class="ar">صاحب شهادة PMP</span><span class="en">by a PMP holder</span></span></div>
+        <ul class="sr-eps"><li><b>02</b><span class="ar">ميثاق المشروع</span><span class="en">Project charter</span></li><li><b>05</b><span class="ar">مصفوفة RACI</span><span class="en">RACI matrix</span></li><li><b>18</b><span class="ar">القيمة المكتسبة</span><span class="en">Earned value</span></li></ul>
+        <div class="sr-prog"><i data-w="100"></i></div>
+        <div class="sr-cta"><a class="pri" href="series/pmp/"><span class="ar">تصفّح الحلقات</span><span class="en">Browse episodes</span> ←</a></div>
+      </div>
+    </article>
+  </div>
+  <p class="sr-note"><span class="ar">الصور أغلفة الحلقات كما نُشرت أو ستُنشر على لينكدإن.</span><span class="en">Images are the episode covers as published, or to be published, on LinkedIn.</span></p>
+</section>
+<script>
+(function(){
+  var RM=false;try{RM=matchMedia("(prefers-reduced-motion: reduce)").matches}catch(e){}
+  var pad=function(n){return(n<10?"0":"")+n};
+  function rowHTML(list){var h="";list.forEach(function(s){h+='<img src="'+s+'" alt="" loading="lazy" decoding="async">'});return h+h}
+  var a=[],b=[];
+  for(var i=1;i<=31;i++){ (i%2?a:b).push("series/tarbawi/t/ep"+pad(i)+".webp"); (i%2?b:a).push("series/pmp/img/t/pmp-ep"+pad(i)+".webp"); (i%3?a:b).push("series/uni/img/t"+pad(i)+".webp"); }
+  var r1=document.getElementById("srRow1"),r2=document.getElementById("srRow2");
+  var filled=false;
+  function fill(){if(filled)return;filled=true;r1.innerHTML=rowHTML(a.slice(0,30));r2.innerHTML=rowHTML(b.slice(0,30))}
+  document.querySelectorAll(".sr-card").forEach(function(card){
+    var pat=card.dataset.reel,reel=card.querySelector(".sr-reel"),start=0,imgs=[];
+    var order=[1,9,14,23,2,5,18,27];
+    for(var k=0;k<4;k++){var im=new Image();im.alt="";im.decoding="async";im.loading="lazy";im.dataset.p=k;imgs.push(im);reel.appendChild(im)}
+    var idx=0;
+    function setSrc(){imgs.forEach(function(im,k){var n=order[(idx+k)%order.length];var s=pat.replace("{n}",pad(n));if(im.getAttribute("src")!==s)im.src=s})}
+    setSrc();
+    var timer=null;
+    function step(){imgs.forEach(function(im){im.dataset.p=(+im.dataset.p+3)%4});
+      var back=imgs.filter(function(im){return im.dataset.p==="3"})[0];idx++;
+      setTimeout(function(){var n=order[(idx+3)%order.length];back.src=pat.replace("{n}",pad(n))},950)}
+    card._play=function(){if(RM||timer)return;timer=setInterval(step,3200+Math.random()*800)};
+    card._stop=function(){clearInterval(timer);timer=null};
+    card.addEventListener("mouseenter",function(){card._stop()});card.addEventListener("mouseleave",function(){if(!document.getElementById("p-series").hidden)card._play()});
+  });
+  function onShow(){fill();var cards=document.querySelectorAll(".sr-card");
+    cards.forEach(function(c){c._play&&c._play();c.querySelectorAll(".sr-prog i").forEach(function(p){setTimeout(function(){p.style.width=p.dataset.w+"%"},300)})});
+    if(!RM)document.querySelectorAll("#p-series [data-count]").forEach(function(el){var to=+el.dataset.count,t0=null;function f(ts){if(!t0)t0=ts;var k=Math.min(1,(ts-t0)/1100);el.textContent=Math.round(to*(1-Math.pow(1-k,3)));if(k<1)requestAnimationFrame(f)}requestAnimationFrame(f)})}
+  function onHide(){document.querySelectorAll(".sr-card").forEach(function(c){c._stop&&c._stop()})}
+  var panel=document.getElementById("p-series"),was=!panel.hidden;
+  new MutationObserver(function(){var vis=!panel.hidden;if(vis&&!was)onShow();if(!vis&&was)onHide();was=vis}).observe(panel,{attributes:true,attributeFilter:["hidden"]});
+  if(was)onShow();
+  document.addEventListener("visibilitychange",function(){if(document.hidden)onHide();else if(!panel.hidden)onShow()});
+})();
+</script>
