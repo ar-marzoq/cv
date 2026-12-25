@@ -171,6 +171,22 @@ html[lang="en"] .term header b{font-family:var(--f-latin)}
 html[lang="en"] .vm .big{font-size:clamp(22px,2.8vw,31px);line-height:1.3}
 .vm .mid{font-size:17px;line-height:1.9;color:var(--ivory);margin:0}
 .vm .glyph{position:absolute;inset-inline-end:-6px;bottom:-30px;font-family:var(--f-display);font-size:150px;line-height:1;color:color-mix(in srgb,var(--tint) 9%,transparent);pointer-events:none}
+.why{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.pillar{position:relative;border:1px solid var(--line);border-radius:16px;padding:22px 20px 18px;background:var(--surface);text-align:start;font:inherit;color:inherit;cursor:pointer;display:grid;gap:8px;align-content:start;overflow:hidden;transition:border-color .2s,transform .2s}
+.pillar:hover,.pillar:focus-visible{border-color:var(--tint);transform:translateY(-2px)}
+.pillar .num{font-size:44px;line-height:1;font-weight:700;color:var(--tint);opacity:.9}
+.pillar h4{margin:0;font-size:18px;color:var(--ivory)}
+.pillar p{margin:0;font-size:14px;color:var(--muted);line-height:1.75}
+.pillar .go{font-size:13px;color:var(--tint);font-weight:600}
+.honours{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.honours>span{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);border-radius:999px;padding:7px 14px;font-size:13.5px;background:var(--surface)}
+.honours>span::before{content:"";width:8px;height:8px;border-radius:50%;background:#F7941D;flex:none}
+.tour{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;counter-reset:t}
+.tour button{counter-increment:t;border:1px solid var(--line);border-radius:14px;padding:14px;background:var(--surface);font:inherit;color:inherit;text-align:start;cursor:pointer;display:grid;gap:6px;align-content:start;transition:border-color .2s}
+.tour button::before{content:counter(t);font-weight:700;color:#fff;background:var(--tint);width:26px;height:26px;border-radius:50%;display:grid;place-items:center;font-size:13px}
+.tour button:hover,.tour button:focus-visible{border-color:var(--tint)}
+.tour b{font-size:14.5px;color:var(--ivory)}.tour small{font-size:12.5px;color:var(--muted);line-height:1.6}
+@media (max-width:900px){.why{grid-template-columns:1fr}.tour{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .values{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
 .value{border:1px solid var(--line);border-radius:14px;padding:16px 18px;background:var(--surface);display:grid;gap:6px;align-content:start;text-align:start;font:inherit;color:inherit;cursor:pointer;transition:border-color .2s,transform .2s}
 .value:hover,.value:focus-visible{border-color:var(--tint);transform:translateY(-2px)}
@@ -493,6 +509,7 @@ header.mast{background-color:transparent!important}
         </div>
         <div class="actions">
           <a class="btn primary" href="mailto:ar.marzoq@gmail.com"><span class="ar">تواصل معي</span><span class="en">Get in touch</span></a>
+          <a class="btn" href="#tour" id="tourBtn"><span class="ar">اطّلع في دقيقتين</span><span class="en">Two-minute tour</span></a>
           <button class="btn" data-copy="ar.marzoq@gmail.com"><span class="ltr">ar.marzoq@gmail.com</span><small><span class="ar">نسخ</span><span class="en">copy</span></small></button>
           <a class="btn li" href="https://www.linkedin.com/in/abdulrhman-marzooq" target="_blank" rel="noopener">LinkedIn</a>
           <button class="btn" data-copy="+966545626000"><span class="ltr">+966 545 626 000</span><small><span class="ar">نسخ</span><span class="en">copy</span></small></button>
@@ -538,6 +555,31 @@ html.paused .reel-run,html.paused .sr-row,html.paused .band::before{animation-pl
 <main><div class="wrap">
 
 <section class="panel" id="p-overview" role="tabpanel">
+  <div id="why">
+    <div class="sec-h"><h3><span class="ar">لماذا عبدالرحمن؟</span><span class="en">Why Abdulrhman?</span></h3><small><span class="ar">ثلاث ركائز تختصر ما أقدّمه</span><span class="en">Three pillars that sum up what I bring</span></small></div>
+    <div class="why">
+      <button class="pillar" data-go="digital"><span class="num">01</span><h4><span class="ar">أبني الأنظمة بنفسي</span><span class="en">I build the systems myself</span></h4><p><span class="ar">أكثر من 60 موقعًا وتطبيقًا للمدرسة هذا العام، بصلاحيات حسب الأدوار، دون مورّد خارجي.</span><span class="en">60+ school sites and apps this year, role-based, with no outside vendor.</span></p><span class="go"><span class="ar">التحول الرقمي ←</span><span class="en">Digital transformation →</span></span></button>
+      <button class="pillar" data-go="series"><span class="num">02</span><h4><span class="ar">أحوّل البحث إلى ممارسة</span><span class="en">I turn research into practice</span></h4><p><span class="ar">ماجستير القيادة التربوية، وثلاث سلاسل أسبوعية تنقل الدراسات وأدوات PMP إلى الميدان.</span><span class="en">An MA in Educational Leadership, and three weekly series that bring studies and PMP tools to schools.</span></p><span class="go"><span class="ar">السلاسل الأسبوعية ←</span><span class="en">Weekly series →</span></span></button>
+      <button class="pillar" data-go="evidence"><span class="num">03</span><h4><span class="ar">التميز المؤسسي</span><span class="en">Institutional excellence</span></h4><p><span class="ar">مدرسة نالت مرحلتاها الابتدائية والمتوسطة «التميز المدرسي» ثلاث سنوات متتالية، وشواهد تدعم الاعتماد الدولي.</span><span class="en">A school whose primary and middle stages earned ETEC School Excellence three years running, with evidence for international accreditation.</span></p><span class="go"><span class="ar">الشواهد ←</span><span class="en">Evidence →</span></span></button>
+    </div>
+    <div class="honours" aria-label="الجوائز والتكريم · Awards">
+      <span><span class="ar">«التميز المدرسي» 2024 · 2025 · 2026</span><span class="en">ETEC School Excellence 2024 · 2025 · 2026</span></span>
+      <span><span class="ar">تكريم في ملتقى التميز المدرسي الوطني 2025</span><span class="en">Honoured, National School Excellence Forum 2025</span></span>
+      <span><span class="ar">تكريم في حفل تميز تعليم جدة</span><span class="en">Honoured, Jeddah Education Excellence Ceremony</span></span>
+    </div>
+  </div>
+
+  <div id="tour">
+    <div class="sec-h"><h3><span class="ar">اطّلع في دقيقتين</span><span class="en">The two-minute tour</span></h3><small><span class="ar">أهم خمس محطات في هذا الملف، بالترتيب</span><span class="en">The five most important stops, in order</span></small></div>
+    <div class="tour">
+      <button data-go="season"><b><span class="ar">الموسم الحالي</span><span class="en">This season</span></b><small><span class="ar">ما أعمل عليه في 2026–2027</span><span class="en">What I'm working on in 2026–27</span></small></button>
+      <button data-go="digital"><b><span class="ar">التحول الرقمي</span><span class="en">Digital transformation</span></b><small><span class="ar">معرض المواقع والتطبيقات</span><span class="en">The sites and apps gallery</span></small></button>
+      <button data-go="evidence"><b><span class="ar">الشواهد والاعتماد</span><span class="en">Evidence & accreditation</span></b><small><span class="ar">التميز المدرسي وCognia</span><span class="en">School Excellence and Cognia</span></small></button>
+      <button data-go="series"><b><span class="ar">السلاسل الأسبوعية</span><span class="en">Weekly series</span></b><small><span class="ar">ثلاث سلاسل على لينكدإن</span><span class="en">Three LinkedIn series</span></small></button>
+      <button data-go="contact"><b><span class="ar">التواصل</span><span class="en">Contact</span></b><small><span class="ar">البريد ولينكدإن</span><span class="en">Email and LinkedIn</span></small></button>
+    </div>
+  </div>
+
   <div>
     <div class="sec-h"><h3><span class="ar">رؤيتي ورسالتي وقيمي</span><span class="en">Vision, mission & values</span></h3><small><span class="ar">البوصلة التي تحكم قراراتي</span><span class="en">The compass behind my decisions</span></small></div>
     <div class="compass">
